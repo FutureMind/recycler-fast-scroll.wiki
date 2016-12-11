@@ -1,2 +1,1 @@
-Good library. Set up within 2 min or less and very easy to customize
-- @JonasDralle
+"Good library. Set up within 2 min or less and very easy to customize"  -[JonasDralle](https://github.com/JonasDralle)
